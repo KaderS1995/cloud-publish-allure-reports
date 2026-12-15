@@ -1,0 +1,8 @@
+{
+  "publisher": "dh",
+  "reportDir": "C:\\PROJECTS\\PLAYWRIGHT\\reports\\dh\\publish-staging\\2026-12-14T16-57-56Z",
+  "excel": "C:\\PROJECTS\\PLAYWRIGHT\\reports\\dh\\2026-12-14T16-57-56Z\\DH-test-results.xlsx",
+  "baseUrl": "https://kaders1995.github.io/cloud-publish-allure-reports/dh/2026-12-14T16-57-56Z/index.html",
+  "generationError": "",
+  "excludedPublicationAttachments": "Playwright trace ZIP files omitted to keep the shared report upload reliable; the complete trace archives remain in the local report."
+}
